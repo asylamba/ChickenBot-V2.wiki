@@ -5,4 +5,4 @@
    * Musique
    * Modérateurs
    * Administrateurs 
-       * [`exit`](https://github.com/asylamba/ChickenBot-V2/wiki/!exit)
+       * [`!exit`](https://github.com/asylamba/ChickenBot-V2/wiki/!exit)
