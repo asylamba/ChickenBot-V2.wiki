@@ -12,7 +12,7 @@ Les commandes sont séparé en plusieurs catégorie
 * `!help` : envoie la liste des commandes
 * `!mort` 
 * `!about` : a propos du bot
-* `command` 
+* `!commande` 
 
 ## Musique
 
