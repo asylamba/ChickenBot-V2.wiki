@@ -16,7 +16,7 @@ Les commandes sont séparer en plusieurs catégorie
 ## Musique
 
 la liste des commandes utiliser par le Music Bot.
-* `!play`
+* `!play url`
 
 ## Modérateur
 
