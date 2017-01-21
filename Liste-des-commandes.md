@@ -1,7 +1,7 @@
 # Liste des commandes 
 
 Les commandes sont de la forme `!commande argument`.  
-Note: le préfixe `!` peux être changé.
+Note: le préfixe `!` peut être changé.
 
 Les commandes sont séparé en plusieurs catégorie
 
