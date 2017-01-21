@@ -8,10 +8,10 @@ Les commandes sont séparé en plusieurs catégorie
 ## Générale
 
 
-* `!ping`
-* `!help`
-* `!mort`
-* `!about`
+* `!ping` : renvoi "pong" et affiche le ping du bot
+* `!help` : envoie la liste des commandes
+* `!mort` 
+* `!about` : a propos du bot
 
 ## Musique
 
@@ -26,4 +26,4 @@ Liste des commandes réservé aux modérateurs
 
 Liste des commandes réservé aux administrateurs
 
-* `!exit`
+* [`!exit`](https://github.com/asylamba/ChickenBot-V2/wiki/!exit) : arrête le bot
