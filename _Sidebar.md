@@ -2,6 +2,12 @@
 
 2. [**Liste des commandes**](https://github.com/asylamba/ChickenBot-V2/wiki/Liste-des-commandes)
    * Générale
+      * `!ping`
+      * `!help`
+      * `!mort` 
+      * `!about
+      * `!commande` 
+
    * Musique
    * Modérateurs
    * Administrateurs 
