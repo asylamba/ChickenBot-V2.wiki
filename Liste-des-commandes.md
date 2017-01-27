@@ -18,6 +18,8 @@ Les commandes sont séparé en plusieurs catégorie
 
 la liste des commandes utiliser par le Music Bot.
 * `!play url`
+* `!joinVoice` : rejoin le salon vocal dans le quel vous êtes (dans guilde sur la quelle le message à été envoyé, la commande PM ne marcheront pas)
+* `!leaveVoice` : quitte le salon vocal  (dans guilde sur la quelle le message à été envoyé, la commande PM ne marcheront pas)
 
 ## Modérateur
 
