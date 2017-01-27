@@ -9,6 +9,9 @@
       * `!commande` 
 
    * Musique
+      * `!play url`
+      * `!joinVoice`
+      * `!leaveVoice`
    * Modérateurs
    * Administrateurs 
        * [`!exit`](https://github.com/asylamba/ChickenBot-V2/wiki/!exit)
