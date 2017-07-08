@@ -9,7 +9,7 @@ Les commandes sont séparé en plusieurs catégorie
 
 
 * `!ping` : renvoi "pong" et affiche le ping du bot
-* `!help` : envoie la liste des commandes
+* `!help` : envoie la liste des commandes, utiliser l'argument show pour ne pas envoyer de mp
 * `!mort` 
 * `!about` : a propos du bot
 * `!commande` 
